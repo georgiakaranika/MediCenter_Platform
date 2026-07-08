@@ -1,0 +1,40 @@
+services:
+  my-db:
+   image: mariadb:latest
+   restart: always
+   environment:
+     MYSQL_ROOT_PASSWORD: rootpassword 
+     MYSQL_DATABASE: medicenter_db
+     MYSQL_USER: user 
+     MYSQL_PASSWORD: password 
+   volumes:
+     - ./db_init/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  db-admin:
+   image: adminer
+   restart: always
+   ports:
+     - "8081:8080"
+   depends_on:
+     - my-db
+
+  doctors-api:
+   build: ./doctors_service
+   ports:
+     - "3000:3000"
+
+  drugs-api:
+   image: svenwal/jsonplaceholder
+   ports:
+     - "4000:3000"
+   volumes:
+     - ./api_data/drugs.json:/usr/src/app/db.json
+
+  appsmith:
+   image: appsmith/appsmith-ce
+   ports:
+     - "80:80"
+     - "9001:9001"
+   restart: unless-stopped
+   volumes:
+     - ./appsmith-data:/appsmith-stacks                   

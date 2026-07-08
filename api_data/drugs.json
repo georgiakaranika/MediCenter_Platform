@@ -1,0 +1,132 @@
+{
+    "drugs": [
+        {
+            "id": 101,
+            "name": "SILICEA",
+            "substance": "SILICON DIOXIDE",
+            "purpose": "Temporary Relief - Acne, Boils",
+            "dosage": "Adults- Take 4 or 6 Pellets by mouth, three times daily.",
+            "price": 12.5
+        },
+        {
+            "id": 102,
+            "name": "QUICK ACTION",
+            "substance": "SALICYLIC ACID",
+            "purpose": "Acne medication",
+            "dosage": "Use up to twice daily.",
+            "price": 15
+        },
+        {
+            "id": 103,
+            "name": "CUPRUM ACETICUM NICOTIANA",
+            "substance": "ARSENIC TRIOXIDE, CUPRIC ACETATE, LOBELIA SPICATA LEAF, PORK KIDNEY, TOBACCO LEAF",
+            "purpose": "Temporary relief of cough",
+            "dosage": "Adults- Dissolve pellets under the tongue 3-4 times daily.",
+            "price": 25.5
+        },
+        {
+            "id": 104,
+            "name": "HYDROCORTISONE",
+            "substance": "HYDROCORTISONE",
+            "purpose": "Anti-itch",
+            "dosage": "Adults- Apply to affected area not more than 3 to 4 times daily.",
+            "price": 6.5
+        },
+        {
+            "id": 105,
+            "name": "RESCUE SLEEP",
+            "substance": "AESCULUS HIPPOCASTANUM FLOWER, CLEMATIS VITALBA FLOWER, HELIANTHEMUM NUMMULARIUM FLOWER, IMPATIENS GLANDULIFERA FLOWER, ORNITHOGALUM UMBELLATUM WHOLE, PRUNUS CERASIFERA FLOWER",
+            "purpose": "Use for relief of occasional sleeplessness caused by stress and repetitive thoughts",
+            "dosage": "Adults- Apply 2 sprays onto the tongue. Additional sprays may be taken during the night as needed. Children under 12: ask a doctor.",
+            "price": 13.5
+        },
+        {
+            "id": 106,
+            "name": "PAIN RELIEVER EXTRA STRENGTH",
+            "substance": "ACETAMINOPHEN",
+            "purpose": "Pain reliever/fever reducer",
+            "dosage": "Adults and children 12 years and over- Take 2 gelcaps every 6 hours while symptoms last. Do not take more than 6 gelcaps in 24 hours, unless directed by a doctor. Do not take for more than 10 days unless directed by a doctor.",
+            "price": 8.5
+        },
+        {
+            "id": 107,
+            "name": "OASIS TEARS LUBRICANT EYE",
+            "substance": "GLYCERIN",
+            "purpose": "Lubricant Eye Drops",
+            "dosage": "Instill 1 or 2 drops in the affected eye(s) as needed.",
+            "price": 7.5
+        },
+        {
+            "id": 108,
+            "name": "THERA PLUS MAXIMUM STRENGTH FEMININE ANTI-ITCH",
+            "substance": "BENZOCAINE, RESORCINOL",
+            "purpose": "External Analgesic",
+            "dosage": "Adults and children 12 years and older- Apply a fingertip amount to the affected area not more than 3 to 4 times daily.",
+            "price": 14.5
+        },
+        {
+            "id": 109,
+            "name": "VERADEX-E",
+            "substance": "LANOLIN, PETROLATUM",
+            "purpose": "Temporarily relieves minor burns, dry, chapped, fissured and macerated skin and lips, also relieves Psoriasis, Eczema, mild sunburn.",
+            "dosage": "Apply a thin film to clean, dry skin three times daily.",
+            "price": 9.5
+        },
+        {
+            "id": 110,
+            "name": "BASIC CARE ACETAMINOPHEN",
+            "substance": "ACETAMINOPHEN",
+            "purpose": "Pain reliever/fever reducer",
+            "dosage": "Adults and children 12 years and over- Take 2 caplets every 6 hours while symptoms last. Do not take more than 6 caplets in 24 hours.",
+            "price": 11.5
+        },
+        {
+            "id": 111,
+            "name": "LIDOZEN",
+            "substance": "LIDOCAINE, MENTHOL",
+            "purpose": "Topical Anesthetic External Analgesic",
+            "dosage": "Adults and Children Over 12 Years- Clean and dry affected area. Remove patch from backing and apply to affected area. Use only one patch at a time, and maximum of four patches / day. Leave patch on for up to 8 hours.",
+            "price": 9.5
+        },
+        {
+            "id": 112,
+            "name": "ACID REDUCER",
+            "substance": "ESOMEPRAZOLE MAGNESIUM",
+            "purpose": "Acid reducer",
+            "dosage": "Adults 18 years of age and older- This product is to be used once a day (every 24 hours), every day for 14 days.",
+            "price": 13.5
+        },
+        {
+            "id": 113,
+            "name": "FOSTER AND THRIVE DRY EYE RELIEF",
+            "substance": "POLYETHYLENE GLYCOL 400",
+            "purpose": "Lubricant",
+            "dosage": "Directions instill 1 to 2 drops in the affected eye(s) as needed.",
+            "price": 5.5
+        },
+        {
+            "id": 114,
+            "name": "NICOTINE",
+            "substance": "NICOTINE",
+            "purpose": "Stop smoking aid",
+            "dosage": "Adults- Use according to the 12 week schedule. Minimize swallowing. Do not chew or swallow lozenge. Do not use more than 20 lozenges per day.",
+            "price": 15.5
+        },
+        {
+            "id": 115,
+            "name": "CERAVE ACNE CONTROL CLEANSER",
+            "substance": "SALICYLIC ACID",
+            "purpose": "Acne treatment",
+            "dosage": "Use twice daily shake well, wet face, then work product into a lather massage onto face avoiding the eyes rinse well.",
+            "price": 16.5
+        },
+        {
+            "id": 116,
+            "name": "LEADER EARWAX REMOVAL DROPS",
+            "substance": "CARBAMIDE PEROXIDE",
+            "purpose": "Earwax removal aid",
+            "dosage": "FOR USE IN THE EAR ONLY. Adults and children over 12 years of age- Tilt head sideways and place 5 to 10 drops into ear. Use twice daily for up to 4 days if needed.",
+            "price": 7.5
+        }
+    ]
+}

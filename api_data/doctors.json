@@ -1,0 +1,108 @@
+{
+    "doctors": [
+        {
+            "id": 200,
+            "name": "Georgios Papadopoulos",
+            "specialty": "Cardiologist",
+            "experience": 10,
+            "rating": 3.8,
+            "consultationFee": 75,
+            "phone": "+30 699 991 5646",
+            "email": "gpapadcardio@clinic.gr",
+            "availability": "Mon - Wed - Fri: 09:00 -14:00",
+            "languages": "Greek, English, German",
+            "image": "https://img.freepik.com/free-photo/doctor-offering-medical-advice_23-2147796520.jpg"
+        },
+        {
+            "id": 201,
+            "name": "Maria Oikonomou",
+            "specialty": "Dermatologist",
+            "experience": 15,
+            "rating": 4,
+            "consultationFee": 50,
+            "phone": "+30 695 441 3902",
+            "email": "mariaoikon@derma.gr",
+            "availability": "Tue - Thu: 16:00 - 20:00",
+            "languages": "Greek, English",
+            "image": "https://img.freepik.com/free-photo/woman-doctor-wearing-lab-coat-with-stethoscope-isolated_1303-29791.jpg"
+        },
+        {
+            "id": 202,
+            "name": "Ioannis Dimitriou",
+            "specialty": "Pathologist",
+            "experience": 20,
+            "rating": 4.5,
+            "consultationFee": 50,
+            "phone": "+30 698 879 1300",
+            "email": "dimitriou@patho.gr",
+            "availability": "Mon to Fri: 08:30 - 13:30",
+            "languages": "Greek, English, Arabic",
+            "image": "https://img.freepik.com/free-photo/smiling-doctor-with-strethoscope-isolated-grey_651396-974.jpg"
+        },
+        {
+            "id": 203,
+            "name": "Eleni Georgiou",
+            "specialty": "Pediatrician",
+            "experience": 30,
+            "rating": 5,
+            "consultationFee": 60,
+            "phone": "+30 691 561 0574",
+            "email": "elgeorgi@pedia.gr",
+            "availability": "Mon to Wed: 10:00 - 18:00",
+            "languages": "Greek, English",
+            "image": "https://img.freepik.com/free-photo/pleased-young-female-doctor-wearing-medical-robe-stethoscope-around-neck-standing-with-closed-posture_409827-254.jpg"
+        },
+        {
+            "id": 204,
+            "name": "Konstantinos Antoniou",
+            "specialty": "Orthopedic",
+            "experience": 28,
+            "rating": 4.7,
+            "consultationFee": 70,
+            "phone": "+30 698 678 5882",
+            "email": "konsantoniou@clinic.gr",
+            "availability": "Mon & Thu: 17:00 - 21:00",
+            "languages": "Greek, English, French",
+            "image": "https://img.freepik.com/free-photo/portrait-smiling-male-doctor_171337-1532.jpg"
+        },
+        {
+            "id": 205,
+            "name": "Anastasia Vasileiou",
+            "specialty": "Ophthalmogist",
+            "experience": 14,
+            "rating": 4,
+            "consultationFee": 45,
+            "phone": "+30 695 749 2060",
+            "email": "anasvasil@eyes.gr",
+            "availability": "Wed & Fri: 09:00 - 15:00",
+            "languages": "Greek, English",
+            "image": "https://img.freepik.com/free-photo/female-doctor-hospital-with-stethoscope_23-2148827775.jpg"
+        },
+        {
+            "id": 206,
+            "name": "Alexandros Nikolaou",
+            "specialty": "Pneumonologist",
+            "experience": 20,
+            "rating": 4.8,
+            "consultationFee": 65,
+            "phone": "+30 690 707 5885",
+            "email": "alexnikolaou@clinic.gr",
+            "availability": "Tue - Thu - Sat: 10:0 - 14:00",
+            "languages": "Greek, English, Arabic",
+            "image": "https://img.freepik.com/free-photo/hospital-healthcare-workers-covid-19-treatment-concept-young-doctor-scrubs-making-daily-errands-clinic-listening-patient-symptoms-look-camera-professional-physician-curing-diseases_1258-57233.jpg"
+        },
+        {
+            "id": 207,
+            "name": "Sofia Karachaliou",
+            "specialty": "Dermatologist",
+            "experience": 21,
+            "rating": 4.35,
+            "consultationFee": 50,
+            "phone": "+30 696 663 8155",
+            "email": "sofiakarac@clinic.gr",
+            "availability": "Mon - Wed: 15:00 - 19:00",
+            "languages": "Greek, English, German",
+            "image": "https://img.freepik.com/free-photo/attractive-young-female-doctor-smiling-camera_1301-7786.jpg"
+        }
+    ]
+}
